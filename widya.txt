@@ -1,0 +1,3 @@
+Nama   : Widya
+Prodi  : ...
+Tujuan : Belajar Git dan GitHub
